@@ -1,189 +1,190 @@
 <!doctype html>
-<html lang="en">
+<html lang="vi">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>RemoteReady AI Kit — Free Career Prompts for Remote Job Seekers</title>
-  <meta name="description" content="Free AI prompts and templates to improve your resume, LinkedIn, Upwork/OnlineJobs profile, interviews, and client outreach for remote jobs." />
+  <title>RemoteReady AI Kit — Bộ prompt miễn phí cho việc làm remote</title>
+  <meta name="description" content="Bộ prompt AI miễn phí giúp sửa CV, hồ sơ LinkedIn/Upwork/OnlineJobs, luyện phỏng vấn và viết proposal cho việc làm remote." />
   <style>
     :root{--bg:#07111f;--card:#0d1b2f;--text:#f7fbff;--muted:#a9b7c9;--line:#213550;--brand:#69f0ae;--brand2:#7bb7ff;--warn:#ffd166;}
-    *{box-sizing:border-box} body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Arial;background:radial-gradient(circle at top left,#13345d 0,#07111f 38%,#08101d 100%);color:var(--text)}
-    .wrap{max-width:1120px;margin:0 auto;padding:28px 20px 70px} nav{display:flex;justify-content:space-between;gap:16px;align-items:center;margin-bottom:62px}.logo{font-weight:900;letter-spacing:-.04em}.tag{font-size:13px;color:var(--muted);border:1px solid var(--line);padding:8px 12px;border-radius:999px}
-    .hero{display:grid;grid-template-columns:1.08fr .92fr;gap:30px;align-items:center}.eyebrow{color:var(--brand);font-weight:800;margin-bottom:12px}h1{font-size:56px;line-height:.98;margin:0 0 20px;letter-spacing:-.06em}.sub{font-size:20px;line-height:1.55;color:var(--muted);margin:0 0 26px}.cta{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;gap:8px;padding:14px 18px;border-radius:14px;text-decoration:none;font-weight:800}.primary{background:var(--brand);color:#04120b}.secondary{border:1px solid var(--line);color:var(--text)}.note{margin-top:14px;color:var(--muted);font-size:14px}.card{background:rgba(13,27,47,.82);border:1px solid var(--line);border-radius:24px;padding:22px;box-shadow:0 18px 80px rgba(0,0,0,.28)}
-    .score{display:grid;grid-template-columns:1fr 1fr;gap:12px}.metric{background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:16px;padding:14px}.metric b{display:block;color:var(--brand2);font-size:24px}.metric span{color:var(--muted);font-size:13px;line-height:1.35}section{margin-top:72px}h2{font-size:34px;letter-spacing:-.04em;margin:0 0 16px}.section-sub{color:var(--muted);line-height:1.55;margin-top:-4px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.mini,.prompt{background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:18px;padding:18px}.mini h3,.prompt h3{margin:0 0 8px}.mini p,.prompt p,li{color:var(--muted);line-height:1.55}.tabs{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}.tab{border:1px solid var(--line);background:rgba(255,255,255,.03);color:var(--text);padding:10px 12px;border-radius:999px;cursor:pointer}.tab.active{background:var(--brand);color:#06120b;border-color:var(--brand)}.prompt-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.prompt pre{white-space:pre-wrap;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:#07111f;border:1px solid var(--line);color:#e6f0ff;border-radius:14px;padding:14px;font-size:13px;line-height:1.5}.copy{border:0;background:var(--brand2);color:#061022;font-weight:850;border-radius:10px;padding:10px 12px;cursor:pointer}.copy.done{background:var(--brand)}.market{display:grid;grid-template-columns:1.2fr .8fr;gap:16px}.price{font-size:34px;color:var(--warn);font-weight:900}.footer{margin-top:70px;border-top:1px solid var(--line);padding-top:24px;color:var(--muted);font-size:14px}
-    @media(max-width:880px){.hero,.grid,.prompt-grid,.market{grid-template-columns:1fr}h1{font-size:42px}nav{margin-bottom:38px}.score{grid-template-columns:1fr}}
+    *{box-sizing:border-box;min-width:0} html{scroll-behavior:smooth} body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Arial,sans-serif;background:radial-gradient(circle at top left,#13345d 0,#07111f 38%,#08101d 100%);color:var(--text);overflow-x:hidden}
+    .wrap{max-width:1120px;margin:0 auto;padding:28px 20px 70px} nav{display:flex;justify-content:space-between;gap:16px;align-items:center;margin-bottom:62px}.logo{font-weight:900;letter-spacing:-.04em;white-space:nowrap}.tag{font-size:13px;color:var(--muted);border:1px solid var(--line);padding:8px 12px;border-radius:999px;text-align:right;overflow-wrap:anywhere}
+    .hero{display:grid;grid-template-columns:1.08fr .92fr;gap:30px;align-items:center}.eyebrow{color:var(--brand);font-weight:800;margin-bottom:12px;overflow-wrap:anywhere}h1{font-size:clamp(40px,5vw,56px);line-height:1;margin:0 0 20px;letter-spacing:-.055em;overflow-wrap:anywhere}.sub{font-size:20px;line-height:1.55;color:var(--muted);margin:0 0 26px}.cta{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 18px;border-radius:14px;text-decoration:none;font-weight:800;text-align:center}.primary{background:var(--brand);color:#04120b}.secondary{border:1px solid var(--line);color:var(--text)}.note{margin-top:14px;color:var(--muted);font-size:14px}.card{background:rgba(13,27,47,.82);border:1px solid var(--line);border-radius:24px;padding:22px;box-shadow:0 18px 80px rgba(0,0,0,.28);overflow:hidden}
+    .score{display:grid;grid-template-columns:1fr 1fr;gap:12px}.metric{background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:16px;padding:14px;overflow:hidden}.metric b{display:block;color:var(--brand2);font-size:24px;line-height:1.1}.metric span{color:var(--muted);font-size:13px;line-height:1.35;overflow-wrap:anywhere}section{margin-top:72px}h2{font-size:clamp(28px,3.6vw,34px);letter-spacing:-.04em;margin:0 0 16px;overflow-wrap:anywhere}.section-sub{color:var(--muted);line-height:1.55;margin-top:-4px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.mini,.prompt{background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:18px;padding:18px;overflow:hidden}.mini h3,.prompt h3{margin:0 0 8px;overflow-wrap:anywhere}.mini p,.prompt p,li{color:var(--muted);line-height:1.55}.tabs{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}.tab{border:1px solid var(--line);background:rgba(255,255,255,.03);color:var(--text);padding:10px 12px;border-radius:999px;cursor:pointer;white-space:normal;line-height:1.2}.tab.active{background:var(--brand);color:#06120b;border-color:var(--brand)}.prompt-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.prompt pre{white-space:pre-wrap;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:#07111f;border:1px solid var(--line);color:#e6f0ff;border-radius:14px;padding:14px;font-size:13px;line-height:1.5;overflow-wrap:anywhere;word-break:break-word;max-width:100%;overflow-x:auto}.copy{border:0;background:var(--brand2);color:#061022;font-weight:850;border-radius:10px;padding:10px 12px;cursor:pointer}.copy.done{background:var(--brand)}.market{display:grid;grid-template-columns:1.2fr .8fr;gap:16px}.price{font-size:clamp(26px,3vw,34px);color:var(--warn);font-weight:900;line-height:1.15}.footer{margin-top:70px;border-top:1px solid var(--line);padding-top:24px;color:var(--muted);font-size:14px;overflow-wrap:anywhere}
+    @media(max-width:880px){.hero,.grid,.prompt-grid,.market{grid-template-columns:1fr}h1{font-size:42px}nav{margin-bottom:38px}.score{grid-template-columns:1fr}.tag{text-align:left}}
+    @media(max-width:520px){.wrap{padding:22px 14px 56px}nav{align-items:flex-start;flex-direction:column}.logo{white-space:normal}.card,.mini,.prompt{padding:16px}.btn{width:100%}.score{gap:10px}.tab{font-size:14px;padding:9px 10px}}
   </style>
 </head>
 <body>
 <div class="wrap">
-  <nav><div class="logo">RemoteReady AI Kit</div><div class="tag">Free prompts · Remote jobs · Freelance profiles</div></nav>
+  <nav><div class="logo">RemoteReady AI Kit</div><div class="tag">Prompt miễn phí · Việc remote · Hồ sơ freelance</div></nav>
   <main class="hero">
     <div>
-      <div class="eyebrow">For remote job seekers, freelancers, VAs, fresh grads, and career switchers</div>
-      <h1>Use AI to make your resume, profile, interviews, and proposals sharper.</h1>
-      <p class="sub">A free toolkit of copy-ready prompts for people applying to remote jobs, VA roles, internships, freelance gigs, and global teams — especially in the Philippines, Vietnam, India, and other emerging markets.</p>
-      <div class="cta"><a class="btn primary" href="#prompts">Start with free prompts</a><a class="btn secondary" href="mailto:nhantiep5@gmail.com?subject=RemoteReady%20AI%20Profile%20Audit">Request a profile audit</a></div>
-      <div class="note">No login. No payment required. Copy a prompt, paste into ChatGPT/Gemini, edit with your real details.</div>
-      <div class="note" style="color:var(--warn);font-weight:800">Launch offer: 5 free mini-audits for early users who give feedback.</div>
+      <div class="eyebrow">Cho người tìm việc remote, freelancer, VA, sinh viên mới ra trường và người đổi nghề</div>
+      <h1>Dùng AI để làm CV, hồ sơ, phỏng vấn và proposal sắc hơn.</h1>
+      <p class="sub">Bộ prompt dùng ngay cho người ứng tuyển việc remote, VA, thực tập, freelance và team quốc tế — ưu tiên Philippines, Việt Nam, Ấn Độ và các thị trường mới nổi.</p>
+      <div class="cta"><a class="btn primary" href="#prompts">Dùng prompt miễn phí</a><a class="btn secondary" href="mailto:nhantiep5@gmail.com?subject=RemoteReady%20AI%20Profile%20Audit">Nhờ kiểm tra hồ sơ</a></div>
+      <div class="note">Không cần đăng nhập. Không cần trả phí. Sao chép prompt, dán vào ChatGPT/Gemini, rồi thay bằng thông tin thật của bạn.</div>
+      <div class="note" style="color:var(--warn);font-weight:800">Ưu đãi ra mắt: 5 lượt mini-audit miễn phí cho người góp phản hồi đầu tiên.</div>
     </div>
     <div class="card">
-      <h3 style="margin-top:0">Best first market to test</h3>
+      <h3 style="margin-top:0">Thị trường test đầu tiên</h3>
       <div class="score">
-        <div class="metric"><b>1st</b><span>Philippines remote/freelance job seekers</span></div>
-        <div class="metric"><b>2nd</b><span>Vietnam students, fresh grads, English/remote workers</span></div>
-        <div class="metric"><b>3rd</b><span>India career switchers — huge but crowded</span></div>
-        <div class="metric"><b>4th</b><span>Nigeria/Kenya remote-work aspirants</span></div>
+        <div class="metric"><b>#1</b><span>Philippines: remote/freelance</span></div>
+        <div class="metric"><b>#2</b><span>Việt Nam: SV mới ra trường, người muốn việc remote</span></div>
+        <div class="metric"><b>#3</b><span>Ấn Độ: lớn nhưng cạnh tranh cao</span></div>
+        <div class="metric"><b>#4</b><span>Nigeria/Kenya: nhóm muốn làm remote</span></div>
       </div>
-      <p class="section-sub">Beachhead: Filipino remote workers/freelancers because English + online jobs + Upwork/OnlineJobs.ph culture already exist.</p>
+      <p class="section-sub">Thử nghiệm chính: Philippines vì tiếng Anh, văn hoá VA/online jobs và Upwork/OnlineJobs.ph đã quen thuộc.</p>
     </div>
   </main>
 
   <section>
-    <h2>What this helps you create</h2>
+    <h2>Bộ kit này giúp bạn tạo gì?</h2>
     <div class="grid">
-      <div class="mini"><h3>Resume bullets</h3><p>Turn weak task descriptions into outcome-focused bullets without inventing fake experience.</p></div>
-      <div class="mini"><h3>LinkedIn / profile</h3><p>Write a clearer headline, about section, and remote-work positioning.</p></div>
-      <div class="mini"><h3>Interview answers</h3><p>Use STAR and simple English frameworks to answer common interview questions.</p></div>
-      <div class="mini"><h3>Freelance proposals</h3><p>Write Upwork/Fiverr/OnlineJobs-style proposals that sound specific, not spammy.</p></div>
-      <div class="mini"><h3>Client outreach</h3><p>Cold DM/email templates for internships, freelance, and remote roles.</p></div>
-      <div class="mini"><h3>Role packs</h3><p>Prompts for VA, customer support, marketing assistant, data/admin, junior dev, and project coordinator.</p></div>
+      <div class="mini"><h3>Bullet CV</h3><p>Biến mô tả công việc yếu thành bullet rõ, có kết quả, nhưng không bịa kinh nghiệm.</p></div>
+      <div class="mini"><h3>LinkedIn / hồ sơ</h3><p>Viết tiêu đề, phần About và định vị bản thân rõ hơn cho việc remote.</p></div>
+      <div class="mini"><h3>Phỏng vấn</h3><p>Dùng STAR và tiếng Anh đơn giản để trả lời câu hỏi phổ biến.</p></div>
+      <div class="mini"><h3>Đề xuất freelance</h3><p>Viết proposal cho Upwork/Fiverr/OnlineJobs cụ thể, không giống spam.</p></div>
+      <div class="mini"><h3>DM / email</h3><p>Mẫu nhắn tin hoặc email cho thực tập, freelance và việc remote.</p></div>
+      <div class="mini"><h3>Gói theo vai trò</h3><p>Prompt cho VA, CS, marketing assistant, data/admin, junior dev và project coordinator.</p></div>
     </div>
   </section>
 
   <section id="prompts">
-    <h2>Copy-ready AI prompts</h2>
-    <p class="section-sub">Choose a pack, copy the prompt, and replace the bracketed text with your real details.</p>
+    <h2>Prompt AI dùng ngay</h2>
+    <p class="section-sub">Chọn một nhóm, copy prompt, rồi thay phần trong [ngoặc] bằng thông tin thật.</p>
     <div class="tabs">
-      <button class="tab active" onclick="showPack('resume', this)">Resume</button>
+      <button class="tab active" onclick="showPack('resume', this)">CV</button>
       <button class="tab" onclick="showPack('profile', this)">LinkedIn / Upwork</button>
-      <button class="tab" onclick="showPack('interview', this)">Interview</button>
-      <button class="tab" onclick="showPack('proposal', this)">Proposal / DM</button>
-      <button class="tab" onclick="showPack('roles', this)">Role packs</button>
+      <button class="tab" onclick="showPack('interview', this)">Phỏng vấn</button>
+      <button class="tab" onclick="showPack('proposal', this)">Đề xuất / DM</button>
+      <button class="tab" onclick="showPack('roles', this)">Theo vai trò</button>
     </div>
     <div id="promptBox" class="prompt-grid"></div>
   </section>
 
   <section>
-    <h2>Beachhead test: Philippines first</h2>
+    <h2>Thử thị trường chính: Philippines trước</h2>
     <div class="grid">
-      <div class="mini"><h3>Why Philippines?</h3><p>English is common, remote/VA work is culturally familiar, and many job seekers already apply through Upwork, OnlineJobs.ph, Fiverr, and global remote teams.</p></div>
-      <div class="mini"><h3>Who should use it?</h3><p>Virtual assistants, customer support applicants, fresh grads, freelancers, career switchers, and anyone improving an English profile for online work.</p></div>
-      <div class="mini"><h3>Also testing</h3><p>Vietnam, India, Nigeria/Kenya, and global remote-work communities. The toolkit stays global; examples will adapt based on feedback.</p></div>
+      <div class="mini"><h3>Vì sao Philippines?</h3><p>Tiếng Anh phổ biến, việc VA/remote quen thuộc, nhiều người đã ứng tuyển qua Upwork, OnlineJobs.ph, Fiverr và team quốc tế.</p></div>
+      <div class="mini"><h3>Ai nên dùng?</h3><p>VA, customer support, sinh viên mới ra trường, freelancer, người đổi nghề và ai muốn nâng hồ sơ tiếng Anh.</p></div>
+      <div class="mini"><h3>Đang test thêm</h3><p>Việt Nam, Ấn Độ, Nigeria/Kenya và cộng đồng remote toàn cầu. Ví dụ sẽ chỉnh theo phản hồi.</p></div>
     </div>
   </section>
 
   <section>
-    <h2>Optional paid help</h2>
+    <h2>Hỗ trợ trả phí tuỳ chọn</h2>
     <div class="market">
       <div class="mini">
-        <h3>Quick Profile Audit</h3>
-        <p>Send your resume/profile + target role. Get rewritten sample bullets, positioning notes, and interview/proposal suggestions.</p>
-        <ul><li>Resume/profile quick review</li><li>10 rewritten bullets or profile lines</li><li>3 interview answers or proposals</li><li>Clear next-step checklist</li></ul>
+        <h3>Audit hồ sơ nhanh</h3>
+        <p>Gửi CV/hồ sơ + vị trí mục tiêu. Nhận bullet viết lại, ghi chú định vị và gợi ý phỏng vấn/proposal.</p>
+        <ul><li>Xem nhanh CV/hồ sơ</li><li>10 bullet hoặc dòng profile viết lại</li><li>3 câu trả lời phỏng vấn hoặc proposal</li><li>Danh sách bước tiếp theo</li></ul>
       </div>
-      <div class="mini"><div class="price">Free for first 5</div><p>After the first feedback slots: $5–10 launch test price. Local pricing available for Philippines/Vietnam/India.</p><a class="btn primary" href="mailto:nhantiep5@gmail.com?subject=RemoteReady%20Quick%20Audit&body=Hi%2C%20I%20want%20a%20Quick%20Profile%20Audit.%0A%0ATarget%20role%3A%0ACountry%3A%0AResume%2Fprofile%20link%3A%0AMain%20problem%3A">Request audit</a></div>
+      <div class="mini"><div class="price">Miễn phí cho 5 người đầu</div><p>Sau 5 lượt phản hồi: giá test $5–10. Có giá theo địa phương cho Philippines/Việt Nam/Ấn Độ.</p><a class="btn primary" href="mailto:nhantiep5@gmail.com?subject=RemoteReady%20Quick%20Audit&body=Hi%2C%20I%20want%20a%20Quick%20Profile%20Audit.%0A%0ATarget%20role%3A%0AQuốc gia%3A%0AResume%2Fprofile%20link%3A%0AV%E1%BA%A5n%20%C4%91%E1%BB%81%20ch%C3%ADnh%3A">Nhờ kiểm tra</a></div>
     </div>
   </section>
 
   <section>
-    <h2>Important rule</h2>
-    <div class="mini"><p>AI should improve your real story, not fake credentials. Use these prompts to clarify your strengths, quantify work honestly, and tailor applications to the role.</p></div>
+    <h2>Nguyên tắc quan trọng</h2>
+    <div class="mini"><p>AI chỉ nên làm câu chuyện thật của bạn rõ hơn, không tạo bằng cấp hay kinh nghiệm giả. Hãy dùng prompt để làm rõ điểm mạnh, lượng hoá công việc trung thực và chỉnh hồ sơ theo từng vị trí.</p></div>
   </section>
 
-  <div class="footer">RemoteReady AI Kit · Contact: nhantiep5@gmail.com · PayPal: caotiep@gmail.com · Built as a free community-first project.</div>
+  <div class="footer">RemoteReady AI Kit · Liên hệ: nhantiep5@gmail.com · PayPal: caotiep@gmail.com · Dự án miễn phí, ưu tiên cộng đồng.</div>
 </div>
 <script>
 const packs={
  resume:[
-  ['Rewrite weak resume bullets',`Act as a practical resume coach for remote jobs. Rewrite these resume bullets to be clearer, outcome-focused, and ATS-friendly. Do not invent results. If metrics are missing, suggest honest placeholders I can fill.
+  ['Viết lại bullet CV',`Hãy đóng vai coach CV thực tế cho việc remote. Viết lại các bullet CV dưới đây sao cho rõ hơn, tập trung vào kết quả và phù hợp ATS. Không bịa số liệu hoặc thành tích. Nếu thiếu số liệu, hãy gợi ý chỗ trống trung thực để tôi tự điền.
 
-Target role: [role]
-My experience: [paste bullets]
-Tone: simple professional English
-Output: before/after table + 5 stronger bullet options.`],
-  ['Tailor resume to job post',`Compare my resume experience with this job post. Identify the top skills to emphasize, missing keywords, and rewrite 8 bullets to fit the role without exaggerating.
+Vị trí mục tiêu: [vị trí]
+Kinh nghiệm của tôi: [dán bullet]
+Giọng văn: tiếng Anh chuyên nghiệp, đơn giản
+Đầu ra: bảng trước/sau + 5 bullet mạnh hơn.`],
+  ['Chỉnh CV theo JD',`So sánh kinh nghiệm trong CV của tôi với JD này. Hãy chỉ ra kỹ năng cần nhấn mạnh, keyword còn thiếu và viết lại 8 bullet cho sát vai trò nhưng không phóng đại.
 
-Job post: [paste]
-My resume: [paste]
-Output: keyword list, gap notes, rewritten bullets.`],
-  ['Fresher resume positioning',`I am a fresher / career switcher applying for [role]. My background is [education/projects/part-time work]. Help me create a resume summary and 6 project/experience bullets that show potential honestly.`]
+JD: [dán JD]
+CV của tôi: [dán CV]
+Đầu ra: keyword, gap, bullet viết lại.`],
+  ['Định vị fresher / đổi nghề',`Tôi là fresher / người đổi nghề đang ứng tuyển vị trí [vị trí]. Nền tảng của tôi là [học vấn/dự án/việc part-time]. Hãy tạo summary CV và 6 bullet dự án/kinh nghiệm thể hiện tiềm năng một cách trung thực.`]
  ],
  profile:[
-  ['LinkedIn headline + About',`Create 10 LinkedIn headline options and one About section for me.
+  ['Headline + About LinkedIn',`Tạo 10 lựa chọn headline LinkedIn và 1 phần About cho tôi.
 
-Target role: [role]
-Country/market: [country]
-Skills: [skills]
-Experience: [experience]
-Personality: clear, humble, credible
-Goal: attract recruiters or remote clients.`],
-  ['Upwork / OnlineJobs profile overview',`Write a profile overview for [Upwork/OnlineJobs/Fiverr] for a beginner/intermediate [role]. Make it specific, trustworthy, and client-focused. Avoid hype.
+Vị trí mục tiêu: [vị trí]
+Thị trường/quốc gia: [quốc gia]
+Kỹ năng: [kỹ năng]
+Kinh nghiệm: [kinh nghiệm]
+Tính cách: rõ ràng, khiêm tốn, đáng tin
+Mục tiêu: thu hút recruiter hoặc client remote.`],
+  ['Tổng quan Upwork / OnlineJobs',`Viết phần giới thiệu hồ sơ cho [Upwork/OnlineJobs/Fiverr] dành cho [vị trí] trình độ beginner/intermediate. Cụ thể, đáng tin và tập trung vào client. Tránh phóng đại.
 
-Skills: [skills]
-Proof/projects: [proof]
-Target clients: [clients]
-Services offered: [services]`],
-  ['Profile audit',`Audit this profile for remote job/freelance applications. Tell me what sounds generic, what is unclear, and rewrite it to be sharper.
+Kỹ năng: [kỹ năng]
+Bằng chứng/dự án: [bằng chứng]
+Client mục tiêu: [khách hàng]
+Dịch vụ cung cấp: [dịch vụ]`],
+  ['Audit hồ sơ',`Audit hồ sơ này cho việc remote/freelance. Hãy nói phần nào chung chung, phần nào chưa rõ, rồi viết lại sắc hơn.
 
-Target role: [role]
-Profile text: [paste]`]
+Vị trí mục tiêu: [vị trí]
+Nội dung hồ sơ: [dán vào đây]`]
  ],
  interview:[
-  ['Tell me about yourself',`Help me answer “Tell me about yourself” for a [role] interview in simple English.
+  ['Tell me about yourself',`Giúp tôi trả lời câu “Tell me about yourself” cho phỏng vấn vị trí [vị trí] bằng tiếng Anh đơn giản.
 
-Background: [background]
-Top skills: [skills]
-Relevant project/work: [example]
-Goal: sound confident but not arrogant
-Output: 30-second, 60-second, and 90-second versions.`],
-  ['STAR answer builder',`Use the STAR method to turn this experience into an interview answer.
+Nền tảng: [nền tảng]
+Kỹ năng chính: [kỹ năng]
+Dự án/công việc liên quan: [ví dụ]
+Mục tiêu: tự tin nhưng không kiêu
+Đầu ra: bản 30 giây, 60 giây và 90 giây.`],
+  ['Dựng câu trả lời STAR',`Dùng phương pháp STAR để biến trải nghiệm này thành câu trả lời phỏng vấn.
 
-Question: [interview question]
-Situation: [context]
-Task: [responsibility]
-Action: [what I did]
-Result: [outcome]
-If result has no numbers, help me phrase it honestly.`],
-  ['Common interview practice',`Generate 10 likely interview questions for [role] and draft simple English answers based on my background.
+Câu hỏi: [câu hỏi phỏng vấn]
+Situation: [bối cảnh]
+Task: [trách nhiệm]
+Action: [tôi đã làm gì]
+Result: [kết quả]
+Nếu kết quả không có số liệu, hãy giúp tôi diễn đạt trung thực.`],
+  ['Luyện câu hỏi phổ biến',`Tạo 10 câu hỏi phỏng vấn có khả năng gặp cho vị trí [vị trí] và soạn câu trả lời tiếng Anh đơn giản dựa trên nền tảng của tôi.
 
-My background: [paste]
-Weaknesses to avoid exposing too much: [optional]`]
+Nền tảng của tôi: [dán vào]
+Điểm yếu cần tránh nói quá nhiều: [tuỳ chọn]`]
  ],
  proposal:[
-  ['Freelance proposal',`Write a short, specific proposal for this freelance job. It should mention the client’s problem, my relevant skill, a simple first step, and one question. Keep it under 150 words.
+  ['Đề xuất freelance',`Viết proposal ngắn, cụ thể cho job freelance này. Cần nhắc đến vấn đề của client, kỹ năng liên quan của tôi, bước đầu đơn giản và 1 câu hỏi. Dưới 150 từ.
 
-Job post: [paste]
-My skill/proof: [paste]
-Tone: helpful, direct, not desperate.`],
-  ['Cold DM for internship/job',`Write 5 short cold DMs asking about internship/job opportunities. Make them respectful and specific, not spammy.
+Job post: [dán vào]
+Kỹ năng/bằng chứng của tôi: [dán vào]
+Giọng văn: hữu ích, thẳng, không tuyệt vọng.`],
+  ['Cold DM xin internship/job',`Viết 5 cold DM ngắn để hỏi cơ hội internship/job. Lịch sự, cụ thể, không spam.
 
-Target person/company: [details]
-My background: [details]
-Role wanted: [role]
-Why this company: [reason]`],
-  ['Follow-up message',`Write 3 polite follow-up messages after I applied or sent a proposal. Tone: concise, professional, not pushy.
+Người/công ty mục tiêu: [chi tiết]
+Nền tảng của tôi: [chi tiết]
+Vai trò mong muốn: [vị trí]
+Vì sao chọn công ty này: [lý do]`],
+  ['Tin nhắn follow-up',`Viết 3 tin nhắn follow-up lịch sự sau khi tôi đã apply hoặc gửi proposal. Giọng văn: ngắn, chuyên nghiệp, không thúc ép.
 
-Context: [what I sent]
-Time since message: [days]`]
+Bối cảnh: [tôi đã gửi gì]
+Thời gian đã qua: [số ngày]`]
  ],
  roles:[
-  ['Virtual Assistant pack',`I want to apply for Virtual Assistant remote jobs. Create: 1 resume summary, 8 resume bullets, 1 Upwork/OnlineJobs profile overview, 5 proposal templates, and 10 interview questions.
+  ['Gói Virtual Assistant',`Tôi muốn ứng tuyển việc Virtual Assistant remote. Hãy tạo: 1 summary CV, 8 bullet CV, 1 phần giới thiệu hồ sơ cho Upwork/OnlineJobs, 5 proposal template và 10 câu hỏi phỏng vấn.
 
-My tools: [Google Workspace, Excel, Canva, CRM, etc.]
-Experience: [paste]
-Target clients: [real estate/ecommerce/coaches/etc.]`],
-  ['Customer Support pack',`Help me position myself for remote customer support roles. Create resume bullets, profile summary, interview answers, and examples showing empathy, speed, documentation, and problem-solving.
+Công cụ tôi biết: [Google Workspace, Excel, Canva, CRM, ...]
+Kinh nghiệm: [dán vào]
+Client mục tiêu: [real estate/ecommerce/coaches/...]`],
+  ['Gói Customer Support',`Giúp tôi định vị bản thân cho việc customer support remote. Tạo bullet CV, summary hồ sơ, câu trả lời phỏng vấn và ví dụ thể hiện empathy, tốc độ, documentation và problem-solving.
 
-Experience: [paste]
-Tools: [Zendesk, Intercom, email, chat, etc.]`],
-  ['Junior Developer / Data Admin pack',`Help me apply for junior developer or data/admin remote roles. Turn my projects into resume bullets, write a LinkedIn About section, and create 5 proposals for small freelance jobs.
+Kinh nghiệm: [dán vào]
+Công cụ: [Zendesk, Intercom, email, chat, ...]`],
+  ['Gói Junior Dev / Data Admin',`Giúp tôi ứng tuyển junior developer hoặc data/admin remote. Biến dự án của tôi thành bullet CV, viết LinkedIn About và tạo 5 proposal cho job freelance nhỏ.
 
-Projects: [paste]
-Tech/tools: [paste]
-Target roles: [paste]`]
+Dự án: [dán vào]
+Tech/tools: [dán vào]
+Vai trò mục tiêu: [dán vào]`]
  ]
 };
-function showPack(name,el){document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active'));el.classList.add('active');const box=document.getElementById('promptBox');box.innerHTML=packs[name].map((p,i)=>`<div class="prompt"><h3>${p[0]}</h3><pre id="p-${name}-${i}">${p[1]}</pre><button class="copy" onclick="copyText('p-${name}-${i}',this)">Copy prompt</button></div>`).join('')}
-function copyText(id,btn){navigator.clipboard.writeText(document.getElementById(id).innerText);btn.textContent='Copied';btn.classList.add('done');setTimeout(()=>{btn.textContent='Copy prompt';btn.classList.remove('done')},1400)}
+function showPack(name,el){document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active'));el.classList.add('active');const box=document.getElementById('promptBox');box.innerHTML=packs[name].map((p,i)=>`<div class="prompt"><h3>${p[0]}</h3><pre id="p-${name}-${i}">${p[1]}</pre><button class="copy" onclick="copyText('p-${name}-${i}',this)">Sao chép prompt</button></div>`).join('')}
+function copyText(id,btn){navigator.clipboard.writeText(document.getElementById(id).innerText);btn.textContent='Đã sao chép';btn.classList.add('done');setTimeout(()=>{btn.textContent='Sao chép prompt';btn.classList.remove('done')},1400)}
 showPack('resume',document.querySelector('.tab'));
 </script>
 </body>
